@@ -1,0 +1,1 @@
+Deze wiki bevat een aantal recepten uit het blauwe handgeschreven receptenboekje van mijn moeder, inclusief Engelse vertaling.
