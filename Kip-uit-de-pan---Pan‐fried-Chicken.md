@@ -16,8 +16,6 @@ Serveren met rijst.
 
 # English
 
-Pan-fried Chicken
-
 Brown 3 chicken legs or thighs in oil in the frying pan.
 
 Set the frying pan with the chicken aside.
@@ -31,3 +29,7 @@ Add the chicken and chicken stock to the vegetables. Let simmer for half an hour
 Thicken slightly with a generous teaspoon of cornstarch and a tablespoon of water.
 
 Serve with rice.
+
+# Origineel
+
+<img width="403" height="181" alt="kip-uit-de-pan" src="https://github.com/user-attachments/assets/6a0e8449-1f58-4d5d-a2c2-392dd680e23a" />
