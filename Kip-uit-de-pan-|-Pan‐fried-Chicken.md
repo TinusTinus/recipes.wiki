@@ -16,9 +16,7 @@ Serveren met rijst.
 
 # English
 
-Brown 3 chicken legs or thighs in oil in the frying pan.
-
-Set the frying pan with the chicken aside.
+Brown 3 chicken legs or thighs in oil in the frying pan. Set the frying pan with the chicken aside.
 
 Put a little oil in the red bread pan and sauté the chopped vegetables: 1/2 winter carrot, 1/2 leek, 1/2 parsnip + a teaspoon of thyme.
 
