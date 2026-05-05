@@ -8,4 +8,4 @@ Cut 2 red bell peppers into pieces, finely chop 1 onion and 2 cloves of garlic. 
 
 # Origineel
 
-<img width="683" height="346" alt="shakshuka" src="https://github.com/user-attachments/assets/c45a3859-0f27-4dc5-b0bf-a801d1661514" />
+<img width="342" height="173" alt="shakshuka" src="https://github.com/user-attachments/assets/c45a3859-0f27-4dc5-b0bf-a801d1661514" />
