@@ -4,7 +4,7 @@
 
 # Engels
 
-Cut 2 red bell peppers into pieces, finely chop 1 onion and 2 cloves of garlic. Add the onion and bell peppers, plus 2 teaspoons of paprika and 1 teaspoon of cumin. Lower the heat and add the garlic. Add 1 can of diced tomatoes. Simmer gently for 10 minutes. Make 4 wells, place 1 egg in each, and cook for 10 minutes with the lid on the pan.
+Cut 2 red bell peppers into pieces, finely chop 1 onion and 2 cloves of garlic. Add the onion and bell peppers, plus 2 teaspoons of paprika and 1 teaspoon of cumin. Lower the heat and add the garlic. Add 1 can of diced tomatoes. Simmer gently for 10 minutes. Make 4 little holes, place 1 egg in each, and cook for 10 minutes with the lid on the pan.
 
 # Origineel
 
