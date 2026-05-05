@@ -3,7 +3,7 @@
 3 kippenpootjes of -dijtjes in olie bruin bakken in de koekenpan.
 De koekenpan met de kip opzij zetten.
 
-In de rode broodpan een beetje olie doen en in stukjes de groente bakken:
+In de rode braadpan een beetje olie doen en in stukjes de groente bakken:
 1/2 winterwortel, 1/2 prei, 1/2 pastinaak + een theelepel tijm.
 
 3 dl. water koken. In het steelpannetje een kippenbouillonblokje overgieten en laten staan.
@@ -18,7 +18,7 @@ Serveren met rijst.
 
 Brown 3 chicken legs or thighs in oil in the frying pan. Set the frying pan with the chicken aside.
 
-Put a little oil in the red bread pan and sauté the chopped vegetables: 1/2 winter carrot, 1/2 leek, 1/2 parsnip + a teaspoon of thyme.
+Put a little oil in the big red pan and sauté the chopped vegetables: 1/2 winter carrot, 1/2 leek, 1/2 parsnip + a teaspoon of thyme.
 
 Boil 3 dl of water and pour over a chicken stock cube in the saucepan and let it stand.
 
